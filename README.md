@@ -1,6 +1,6 @@
 # Hi, I'm Uras
 
-Python Developer specializing in lightweight, reliable, and custom **Discord Bots**. I focus on building clean backend logic, modern Slash Commands, interactive UI components, and real-time API integrations without unnecessary bloat.
+Python Developer specializing in lightweight and also a website developer, reliable, and custom **Discord Bots**. I focus on building clean backend logic, modern Slash Commands, interactive UI components, and real-time API integrations without unnecessary bloat.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)
 ![discord.py](https://img.shields.io/badge/discord.py-v2.0%2B-blue?style=flat-square&logo=discord)
