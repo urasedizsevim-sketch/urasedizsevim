@@ -31,10 +31,10 @@ Python Developer specializing in lightweight, reliable, and custom **Discord Bot
 
 | Project | Description | Key Tech |
 | :--- | :--- | :--- |
-| **[Economy & Currency Bot](#)** | Live crypto and fiat currency converter with local balance tracking. | `discord.py`, CoinGecko & Exchange APIs, JSON |
-| **[Welcome & Goodbye Bot](#)** | Automated member greeting/farewell system with custom placeholders and smart channel detection. | `discord.py`, Gateway Intents, Slash Commands |
-| **[Interactive Poll Bot](#)** | Button-based server voting system with live updates and persistent state after restarts. | `discord.py`, Persistent Views, JSON |
-| **[Personal Website](#)** | Clean, responsive personal portfolio site hosted on GitHub Pages. | HTML, CSS, JavaScript, GitHub Pages |
+| **[Economy & Currency Bot](https://github.com/urasedizsevim-sketch/discord-economy-bot2)** | Live crypto and fiat currency converter with local balance tracking. | `discord.py`, CoinGecko & Exchange APIs, JSON |
+| **[Welcome & Goodbye Bot](https://github.com/urasedizsevim-sketch/discord-welcome-goodbye-bot)** | Automated member greeting/farewell system with custom placeholders and smart channel detection. | `discord.py`, Gateway Intents, Slash Commands |
+| **[Interactive Poll Bot](https://github.com/urasedizsevim-sketch/discord-poll-bot)** | Button-based server voting system with live updates and persistent state after restarts. | `discord.py`, Persistent Views, JSON |
+| **[Personal Website](https://urasedizsevim.org)** | Clean, responsive personal portfolio site hosted on GitHub Pages. | HTML, CSS, JavaScript, GitHub Pages |
 
 ---
 
