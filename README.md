@@ -35,6 +35,14 @@ Python Developer specializing in lightweight, reliable, and custom **Discord Bot
 
 ---
 
+## Preview for bots
+
+![Bot Preview](./demo.gif)
+![Bot Preview2](./demo2.gif)
+![Bot Preview3](./demo3.gif)
+
+---
+
 ## Custom Bot Commissions
 
 Looking for a custom Discord bot tailored for your server, community, or business?  
