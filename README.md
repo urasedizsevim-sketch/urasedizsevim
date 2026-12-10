@@ -21,7 +21,7 @@ Python Developer specializing in lightweight, reliable, and custom **Discord Bot
 - **Language:** Python 3
 - **Framework:** `discord.py` (v2.0+)
 - **Data & Config:** JSON, REST APIs, `python-dotenv`
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub, VS Code, Pycharm
 
 ---
 
