@@ -57,4 +57,5 @@ Looking for a custom Discord bot tailored for your server, community, or busines
 Feel free to reach out for custom development inquiries.
 
 - **Discord:** `uras0402_95891`
+- **Website:** [urasedizsevim.org](https://urasedizsevim.org)
 <!-- - **Fiverr:** [Check out my Fiverr Gig](https://www.fiverr.com/) -->
